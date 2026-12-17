@@ -78,6 +78,4 @@ cd backend
 - OAuth2 Password Flow via `POST /token` (`OAuth2PasswordRequestForm`) and `POST /api/auth/login`
 - Short-lived signed JWT tokens (`ACCESS_TOKEN_EXPIRE_MINUTES=30`), `bcrypt` password hashing, and Role-Based Access Control (`farmer`, `admin`)
 
-## Group Members
-- Add group member names & roll numbers here before final submission.
-- Add final model metrics screenshots here before final submission.
+
